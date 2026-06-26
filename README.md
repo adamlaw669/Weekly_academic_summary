@@ -8,8 +8,6 @@ A Streamlit application for generating formatted weekly academic summaries from 
 - Generate structured WhatsApp-formatted summaries automatically
 - Optional AI polishing via NVIDIA's OpenAI-compatible API
 - View and manage summary history in the sidebar
-- Download all summaries as JSON
-- Professional, emoji-free output
 
 ## Requirements
 
