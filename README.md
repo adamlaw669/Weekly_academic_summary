@@ -1,4 +1,4 @@
-# Stats 200L - Weekly Summary Generator
+# Weekly Academic Summary Generator
 
 A Streamlit application for generating formatted weekly academic summaries from course details. Converts your weekly course activities into clean, structured WhatsApp messages ready for study group communication.
 
